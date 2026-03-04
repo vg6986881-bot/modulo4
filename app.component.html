@@ -1,0 +1,18 @@
+
+<mgl-map
+  style="mapbox://styles/mapbox/streets-v11"
+  [zoom]="[10]"
+  [center]="[-87.2068, 14.0723]">
+
+  <mgl-marker [lngLat]="[-87.2068, 14.0723]">
+    <button appClickTracker="marker" (click)="alert('Marker clicked!')">📍</button>
+  </mgl-marker>
+
+</mgl-map>
+
+<app-animated-box></app-animated-box>
+
+<h3>Tracking counters</h3>
+<div *ngFor="let item of (counts$ | async) | keyvalue">
+  {{item.key}} : {{item.value}}
+</div>

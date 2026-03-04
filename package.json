@@ -1,0 +1,26 @@
+
+{
+  "name": "angular-mapbox-tracking-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "ng serve",
+    "test": "ng test",
+    "e2e": "cypress open"
+  },
+  "dependencies": {
+    "@angular/animations": "^17.0.0",
+    "@angular/common": "^17.0.0",
+    "@angular/core": "^17.0.0",
+    "@angular/platform-browser": "^17.0.0",
+    "@angular/platform-browser-dynamic": "^17.0.0",
+    "@ngrx/store": "^17.0.0",
+    "ngx-mapbox-gl": "^10.0.0",
+    "mapbox-gl": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/mapbox-gl": "0.49.0",
+    "cypress": "^13.0.0",
+    "jasmine-core": "^5.0.0"
+  }
+}
